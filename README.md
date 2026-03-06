@@ -45,4 +45,3 @@ Anyone visiting that URL can use the app. They’ll be asked to choose a photo f
 - [Feature spec](specs/001-photo-album-organizer/spec.md)
 - [Implementation plan](specs/001-photo-album-organizer/plan.md)
 - [Tasks](specs/001-photo-album-organizer/tasks.md)
-# photo-album-organizer

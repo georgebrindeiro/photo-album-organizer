@@ -1,0 +1,38 @@
+---
+description: Project Development Guidelines
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# roadmap-hub Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2026-03-06
+
+## Active Technologies
+- TypeScript 5.x + React 18, Vite, idb (IndexedDB wrapper), React Router (001-photo-album-organizer)
+- IndexedDB (profile, albums, photos, photoBlobs); photo files on disk under user-chosen root(s), accessed via File System Access API or file inpu (001-photo-album-organizer)
+
+- TypeScript 5.x + React 18, Vite, IndexedDB (e.g. via `idb`), File System Access API (with fallback for directory/file selection) (001-photo-album-organizer)
+
+## Project Structure
+
+```text
+src/
+tests/
+```
+
+## Commands
+
+npm test && npm run lint
+
+## Code Style
+
+TypeScript 5.x: Follow standard conventions
+
+## Recent Changes
+- 001-photo-album-organizer: Added TypeScript 5.x + React 18, Vite, idb (IndexedDB wrapper), React Router
+
+- 001-photo-album-organizer: Added TypeScript 5.x + React 18, Vite, IndexedDB (e.g. via `idb`), File System Access API (with fallback for directory/file selection)
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->
